@@ -7,6 +7,7 @@ BASE = """
 <!DOCTYPE html>
 <html lang="fr">
 <head>
+<meta name="google-site-verification" content="YuKpXFE4noUjQBsHvRh8-CmWisMRdEi4t6GxJEM1wH0" />
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
